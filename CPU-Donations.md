@@ -8,13 +8,13 @@ Open your Mod List from the Minecraft Main Menu
 
 ![1](https://i.imgur.com/hNmV3wq.png)
 
-Search for PixelPlus in the list
+Search for PixelPlus in the list and click `Config`
 ![2](https://i.imgur.com/nwEzIRr.png)
 
-Open the Options
+Click to open `Options`
 ![3](https://i.imgur.com/aJkwulc.png)
 
-Set CPU Donations to false
+Click to set `CPU Donations` to `false`
 ![4](https://i.imgur.com/JBPcW9Q.png)
 
-Click Done
+Click `Done` and return to the Main Menu
