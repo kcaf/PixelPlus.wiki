@@ -5,7 +5,6 @@ The development of this mod is supported by CPU Donations. But what does that me
 # How to OPT OUT
 
 Open your Mod List from the Minecraft Main Menu
-
 ![1](https://i.imgur.com/hNmV3wq.png)
 
 Search for PixelPlus in the list and click `Config`
